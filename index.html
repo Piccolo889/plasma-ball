@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Plasma Ball</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="plasma"></canvas>
+
+  <div id="controls">
+    <label for="voltage">
+      Voltage:
+      <span id="voltage-value">5</span>
+    </label>
+    <input
+      type="range"
+      id="voltage"
+      min="0"
+      max="10"
+      step="1"
+      value="5"
+    />
+  </div>
+
+  <!-- Looping low background hum -->
+  <audio id="buzz" src="buzz.mp3" preload="auto" loop></audio>
+
+  <!-- Short zap sound for strong arcs -->
+  <audio id="zap" src="zap.mp3" preload="auto"></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>
